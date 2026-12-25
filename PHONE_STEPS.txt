@@ -1,0 +1,13 @@
+KUSHAL H4CKS Android APK build
+
+1. Download and extract this ZIP.
+2. On GitHub, create a new repository.
+3. Upload the contents of this folder, including the hidden .github folder.
+4. Open the repository's Actions tab.
+5. Select 'Build Android APK' and tap 'Run workflow'.
+6. When the run finishes, open it and download the artifact named
+   KUSHAL-H4CKS-debug-apk. Extract the artifact ZIP to get the APK.
+
+This is a debug companion-app prototype. It does not connect to Free Fire,
+generate guest accounts, modify game data, or automate gameplay. The Telegram
+and YouTube link section can be filled after you provide the URLs.
